@@ -34,6 +34,7 @@ header p{margin:6px 0 18px;color:var(--soft)}
 .meta{text-align:center;color:var(--soft);font-size:16px;margin:10px 0 0}
 .note{background:var(--warn);color:var(--warnink);border-radius:12px;padding:14px 16px;margin:18px 0 0}
 ol{margin:0;padding:0;list-style:none;counter-reset:n}
+#playtest ol{margin-top:14px}
 ol li{counter-increment:n;position:relative;padding:12px 0 12px 50px;border-top:1px solid var(--line)}
 ol li:first-child{border-top:0}
 ol li::before{content:counter(n);position:absolute;left:0;top:13px;width:34px;height:34px;border-radius:50%;background:var(--go);color:#fff;font-weight:900;text-align:center;line-height:34px}
@@ -113,6 +114,24 @@ a{color:inherit}
 <img src="s3.jpg" loading="lazy" alt="各種兵種">
 </section>
 
+<section id="playtest">
+<h2>幫忙測試 Google Play 版</h2>
+<p>遊戲正式上架前，需要至少 12 位朋友一起測試 14 天。願意幫忙的話，照下面做就能加入，不用付錢。只想玩玩看的人，用最上面的按鈕下載就好，不用加入。</p>
+<a class="go alt" href="https://groups.google.com/g/simplifiedrts-testers">加入測試群組</a>
+<p class="meta">要用 Android 手機，還有 Google 帳號</p>
+<ol>
+<li>按「加入測試群組」，再按「加入群組」。請用手機 Play 商店登入的那個 Google 帳號。</li>
+<li>跟給你網址的朋友說「我加入了」。名單要人工開放，不是馬上就能裝，請等他把安裝連結傳給你。</li>
+<li>用朋友傳的連結，從 Play 商店安裝，打開玩一下，再告訴他。他會再傳一個連結，打開後按「成為測試員」，就完成了。</li>
+<li>之後 14 天，請不要退出測試，也先不要刪掉遊戲，有空多玩幾場。</li>
+</ol>
+<ul>
+<li>手機已經裝了這一頁的版本，要先刪掉，才能改裝 Play 商店的版本，戰績會不見。</li>
+<li>Play 商店如果說要付錢，先不要買，跟給你網址的朋友說。</li>
+<li>加入後，開發者會看到你的 Google 帳號信箱，只用來開放測試，其他成員看不到。</li>
+</ul>
+</section>
+
 <footer>
 <p>玩了有什麼想法，或遇到閃退，跟給你網址的朋友說就好。</p>
 <p><a href="https://lokun2023-bot.github.io/simplified-rts-privacy/">隱私權政策</a></p>
@@ -120,7 +139,7 @@ a{color:inherit}
 </main>
 <script>
 var u = navigator.userAgent, $ = function (id) { return document.getElementById(id); };
-if (/iPhone|iPad|iPod/.test(u) || (/Macintosh/.test(u) && navigator.maxTouchPoints > 1)) { $('ios').hidden = false; $('phone').hidden = true; $('pc').hidden = true; }
+if (/iPhone|iPad|iPod/.test(u) || (/Macintosh/.test(u) && navigator.maxTouchPoints > 1)) { $('ios').hidden = false; $('phone').hidden = true; $('pc').hidden = true; $('playtest').hidden = true; }
 else if (/ Line\/|FBAN|FBAV|FB_IAB|Instagram|MicroMessenger/i.test(u)) $('inapp').hidden = false;
 else if (/Macintosh/.test(u)) $('mac').hidden = false;
 else if (/Windows NT/.test(u)) {   // 用電腦打開：電腦版放在前面
